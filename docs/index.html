@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Flowers - Interactive AI Project</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; display: flex; flex-direction: column; }
+        header { background: rgba(0, 0, 0, 0.3); padding: 2rem 0; text-align: center; color: white; }
+        header h1 { font-size: 3.5rem; margin-bottom: 0.5rem; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); }
+        .container { max-width: 1000px; margin: 0 auto; padding: 2rem; flex: 1; }
+        .intro { background: white; padding: 2rem; border-radius: 10px; margin-bottom: 2rem; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); }
+        .intro h2 { color: #667eea; margin-bottom: 1rem; font-size: 2rem; }
+        .intro p { color: #333; line-height: 1.8; margin-bottom: 1rem; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+        .feature-card { background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); transition: transform 0.3s ease; }
+        .feature-card:hover { transform: translateY(-5px); box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2); }
+        .feature-card h3 { color: #667eea; margin-bottom: 0.5rem; }
+        .feature-card p { color: #666; line-height: 1.6; }
+        .modules { background: white; padding: 2rem; border-radius: 10px; margin: 2rem 0; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); }
+        .modules h2 { color: #667eea; margin-bottom: 1.5rem; }
+        .module-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+        .module-item { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 1rem; border-radius: 6px; text-align: center; }
+        .cta-section { background: white; padding: 2rem; border-radius: 10px; text-align: center; margin-bottom: 2rem; }
+        .cta-button { display: inline-block; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 0.8rem 2rem; border-radius: 5px; text-decoration: none; font-weight: 600; transition: transform 0.3s; }
+        .cta-button:hover { transform: scale(1.05); }
+        footer { background: rgba(0, 0, 0, 0.3); color: white; text-align: center; padding: 2rem; margin-top: auto; }
+        footer a { color: white; text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌸 Virtual Flowers</h1>
+        <p>Interactive AI-Powered Experience with Computer Vision</p>
+    </header>
+    <div class="container">
+        <div class="intro">
+            <h2>Welcome to Virtual Flowers</h2>
+            <p>Virtual Flowers is an innovative TouchDesigner-based project combining cutting-edge AI and computer vision for interactive experiences.</p>
+        </div>
+        <div class="features">
+            <div class="feature-card"><h3>👁️ Face Tracking</h3><p>Real-time facial detection and mapping</p></div>
+            <div class="feature-card"><h3>✋ Hand Tracking</h3><p>Gesture recognition and pose estimation</p></div>
+            <div class="feature-card"><h3>🧍 Pose Detection</h3><p>Full-body movement capture</p></div>
+            <div class="feature-card"><h3>📸 Image Processing</h3><p>Object tracking and classification</p></div>
+            <div class="feature-card"><h3>⚡ Real-Time</h3><p>Optimized performance</p></div>
+            <div class="feature-card"><h3>🎨 Creative Tools</h3><p>For artists and developers</p></div>
+        </div>
+        <div class="modules">
+            <h2>Available Modules</h2>
+            <div class="module-list">
+                <div class="module-item">📊 MediaPipe</div>
+                <div class="module-item">😊 Face Detector</div>
+                <div class="module-item">👁️ Face Tracking</div>
+                <div class="module-item">✋ Hand Tracking</div>
+                <div class="module-item">🧍 Pose Tracking</div>
+                <div class="module-item">🔍 Object Detection</div>
+            </div>
+        </div>
+        <div class="cta-section">
+            <h2>Get Started</h2>
+            <a href="https://github.com/mhetreyash1905-oss/VirtualFlowers" class="cta-button">View on GitHub</a>
+        </div>
+    </div>
+    <footer>
+        <p><strong>Virtual Flowers</strong> - Interactive AI Project</p>
+        <p>Created by <a href="https://github.com/mhetreyash1905-oss">Hetrey</a></p>
+    </footer>
+</body>
+</html>
